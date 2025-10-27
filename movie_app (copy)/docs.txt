@@ -1,0 +1,11 @@
+cd movie_app
+python -m venv .movie_app_venv && . .movie_app_venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --host 0.0.0.0 --port 8000
+
+ffmpeg -i input.mkv -c:v libx264 -c:a aac -movflags +faststart output.mp4
+
+
+
+app/main.py 
+video/Ek Deewane ki Deewaniyat (2025) Bollywood Hindi Movie HQCam 1080p.mkv
